@@ -83,3 +83,7 @@ For a real clip, follow the [evaluation guide](skills/action-to-gpt-evals/SKILL.
 ## Add a discipline
 
 Create a sibling skill named `action-to-gpt-<discipline>` with a `SKILL.md` and `agents/openai.yaml`. Register discriminating evidence in [routes.json](skills/action-to-gpt/references/routes.json). Describe the observable contact, at least one tempting false positive, microphone perspective, a Sound brief and a review check. Reuse the common cue contract. Add a positive case, an ambiguous counterexample and a scene-level acceptance scenario.
+
+## License
+
+This project’s original work is available under the [MIT License](LICENSE). The license excludes the footage and audio from OpenAI’s demo, including the footage in the animated preview.
