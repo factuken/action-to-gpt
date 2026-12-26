@@ -20,6 +20,7 @@ __pycache__/
 cookies*.txt
 *.log
 *.part
+*.gif
 *.mp4
 *.webm
 *.mkv
@@ -37,5 +38,6 @@ cookies*.txt
 *.npy
 *.zip
 
-# The single credited reference clip linked from the README.
+# The credited README clip and its animated preview.
+!/examples/action-to-gpt.gif
 !/examples/openai-glove-to-heart.mp4

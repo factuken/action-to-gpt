@@ -1,5 +1,9 @@
 # Action to GPT
 
+[![Hear every move. Action to GPT preview with timed cues for a sleeve rustling, a glove touching a chest and a boot pushing off.](examples/action-to-gpt.gif)](examples/openai-glove-to-heart.mp4)
+
+[**Watch the clip with sound** (2.6 s, MP4)](examples/openai-glove-to-heart.mp4) · Original footage and audio from [OpenAI’s “Reasoning meets sound” on X](https://x.com/OpenAI/status/2135793133971792120).
+
 **Sound design for a video you already have.** Give Codex a clip and ask for realistic sound. The director inspects the picture and the existing recording, calls the relevant specialists, and builds a timed mix with GPT Sound. Dialogue and audience reactions stay anchored to the original picture.
 
 > Use $action-to-gpt on the attached clip. Treat the blocked jab, the missed hook and the clean counter differently. Keep the original commentary, timing and picture.
@@ -8,13 +12,7 @@ This is a local collection of skills and media tools. It is designed for an agen
 
 ## Hearing a gesture
 
-Watch the diver bring a gloved hand to her chest. The fabric moves first, then the glove makes contact. Both sounds sit inside the same station ambience. This is the kind of timing decision an AI sound designer has to make before placing an effect.
-
-<video controls preload="none" src="examples/openai-glove-to-heart.mp4"></video>
-
-[Open the 2.6-second clip with sound](examples/openai-glove-to-heart.mp4) · [Source: OpenAI on X, “Reasoning meets sound”](https://x.com/OpenAI/status/2135793133971792120)
-
-OpenAI's GPT-Ada demonstration illustrates how AI can match sound effects to motion. In Action to GPT, the agent marks the sleeve motion and the contact separately, then uses GPT Sound to generate the missing effects.
+In OpenAI’s GPT-Ada demo above, the child behind the glass raises an arm and a wool sleeve rustles. A moment later, the diver presses a glove to her chest. Action to GPT would mark those gestures separately, listen for what the recording already captured and use GPT Sound to add only the missing effects.
 
 ## Start here
 
