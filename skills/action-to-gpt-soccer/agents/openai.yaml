@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT · Soccer"
+  short_description: "Time kicks, deflections, turf and goal sounds"
+  default_prompt: "Use $action-to-gpt-soccer to map touches and movement in this soccer clip."

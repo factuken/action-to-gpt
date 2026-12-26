@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT · Basketball"
+  short_description: "Follow dribbles, shoes, rim and net contacts"
+  default_prompt: "Use $action-to-gpt-basketball to time the dribbles and rim contacts in this basketball clip."

@@ -1,0 +1,7 @@
+# Presentation
+
+- The original occupies 80% of the opening picture. The right 20% previews the enhanced color. One narrow divider moves left until the enhanced image fills the frame. The short preview caption expands as space opens up.
+- The captions are **Original Sound**, **Improved** and **Improved with /action-to-gpt**. Keep them clear of faces, scores and sponsor graphics. The enhanced side uses the original color. The original side uses 82% chroma. The demonstration changes neither speed nor ordering.
+- The default export has no music, transition sound, black footer, waveform or rewind. If the user wants other visuals or languages, change only the requested presentation. Check the rendered frames, including the widest label and the divider at center.
+- A switch time is relative to the start of the selected clip. The transition crosses the vertical center at that time. Supply a sweep that fits the surrounding action. Keep the marked contacts outside the short audio blend if possible.
+- The optional renderer targets ordinary constant-frame-rate landscape SDR video with square pixels, unrotated 8-bit 4:2:0 video and BT.709 color. It requires FFmpeg with libx264. Use `--font` for a local TTF or OTF if desired. Never quietly convert HDR or change frame cadence for a comparison. If the source is unsupported, deliver the requested sound work and report the presentation limitation.

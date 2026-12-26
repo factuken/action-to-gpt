@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT · Mixed Martial Arts"
+  short_description: "Separate strikes, clinches and mat landings"
+  default_prompt: "Use $action-to-gpt-mma to plan the sounds of the strikes and grappling in this clip."

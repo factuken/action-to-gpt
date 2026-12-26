@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT · Everyday Foley"
+  short_description: "Score movement and objects across other scenes"
+  default_prompt: "Use $action-to-gpt-foley to break down this scene into plausible physical sound cues."

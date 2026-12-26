@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT · Boxing"
+  short_description: "Time glove contacts, blocks, misses and footwork"
+  default_prompt: "Use $action-to-gpt-boxing to score this boxing exchange from frame-level evidence."

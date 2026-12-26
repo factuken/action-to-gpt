@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT · Sound Evals"
+  short_description: "Check timing, routing, fidelity and listening quality"
+  default_prompt: "Use $action-to-gpt-evals to evaluate this sound mix against the reference video and cue sheet."

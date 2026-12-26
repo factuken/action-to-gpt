@@ -1,0 +1,20 @@
+{
+  "assets": {
+    "mitt": {
+      "origin": "sound",
+      "family": "block",
+      "seconds": 3.0,
+      "prompt": "One compact padded leather slap as a jab lands on a raised glove. Ringside perspective, short natural decay, room for the tail, no commentary, crowd or music."
+    },
+    "hook": {
+      "origin": "local",
+      "family": "impact"
+    }
+  },
+  "events": [
+    {"id":"guard","frame":18,"kind":"block","object":"lead","asset":"mitt","anchor_ms":430,"start_ms":360,"end_ms":680,"strength":0.47,"pan":-0.08,"note":"The raised glove folds back and the head stays still."},
+    {"id":"wide","frame":27,"kind":"miss","object":"rear","note":"The defender ducks. The glove passes over the shoulder."},
+    {"id":"short","frame":39,"kind":"clean","object":"lead","asset":"hook","anchor_ms":91,"strength":0.82,"distance":"mid","pan":0.07,"note":"The glove touches the cheek before the head turns."},
+    {"id":"hidden","frame":55,"kind":"uncertain","note":"The referee obscures both gloves. There is no clear rebound."}
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT · Sound Comparison"
+  short_description: "Compare matched audio on one continuous timeline"
+  default_prompt: "Use $action-to-gpt-comparison to make a single-pass comparison with a moving divider."

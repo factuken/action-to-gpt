@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT · Tennis"
+  short_description: "Separate racket contact, bounce and court movement"
+  default_prompt: "Use $action-to-gpt-tennis to map each racket hit and bounce in the rally."

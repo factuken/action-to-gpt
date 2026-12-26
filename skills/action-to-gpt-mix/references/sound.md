@@ -1,0 +1,12 @@
+# GPT Sound handoff
+
+The host agent handles generation. The repository has no login step. Work in a private session folder outside the repository.
+
+1. Locate the installed `audiogen:generate-audio` skill and the Sound connector. Follow their current instructions, including saving, continuation files, status checks and recovery. Use `generate_audio` for effects. This package does not provide speech or music generation.
+2. Read the pending entries from `requests.json`. Each value under `requests` is a tool payload with `seconds` and `caption.description`. The key is a local asset name. Send just the payload. Keep any private filenames, dialogue, sample IDs and the source video out of prompts. Ask for the action, material, distance, acoustic perspective, timing, variation and pauses. Isolate unrelated layers.
+3. Before submitting, check the session's private generation history. A missing WAV alone is not permission for another take. Record the submission status and the provider receipt in the session, outside the package. Never repeat an uncertain request or try to bypass a block. Resolve pending or missing-file cases using the Sound skill. If a job remains unresolved, preserve the work and say what is missing.
+4. Save `assets/ID.wav` and the matching `assets/ID.dat` under the same base name. Verify both sizes against the provider response. Reuse verified local files when present. Keep original takes unchanged. For a user-supplied file, stage a WAV copy and set `origin` to `local`.
+5. Check duration, signal and sound identity. Use a supported private audio review path if available. Otherwise report the scope of the numerical checks. Keep long data and binary transfers out of text messages. The `peaks` command prints only a bounded list of candidate positions.
+6. Update cue selections after review. A second `prepare` needs a fresh name such as `--name ready`. Resolve partial assets in place. Check the `missing_continuation` list with the Sound recovery instructions. If the continuation cannot be recovered, preserve the usable WAV and disclose the missing continuation. Clear `unmarked` by entering real anchors. A new request sheet is not a new generation instruction.
+
+If Sound is unavailable, use approved local takes or return the pending cue sheet and request list. Never present placeholders as generated sounds. No material needs to be uploaded merely to run the offline evaluation suite.

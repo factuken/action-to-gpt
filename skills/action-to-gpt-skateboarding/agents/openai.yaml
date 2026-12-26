@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT · Skateboarding"
+  short_description: "Track wheels, pop, grinds and landings"
+  default_prompt: "Use $action-to-gpt-skateboarding to plan board, wheel and landing sounds for this skate clip."

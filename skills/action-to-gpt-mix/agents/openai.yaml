@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT · Foley Mix"
+  short_description: "Prepare Sound takes and mix timed effects"
+  default_prompt: "Use $action-to-gpt-mix to mix a timed sound plan with the original recording."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT"
+  short_description: "Direct video sound design from visible motion"
+  default_prompt: "Use $action-to-gpt to analyze my clip and enhance its sound while preserving the picture and dialogue."

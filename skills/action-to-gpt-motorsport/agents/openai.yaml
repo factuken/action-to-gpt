@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action to GPT · Motorsport"
+  short_description: "Match engine load, tires and passing vehicles"
+  default_prompt: "Use $action-to-gpt-motorsport to trace the vehicle passes and surface changes in this clip."

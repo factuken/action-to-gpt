@@ -1,0 +1,74 @@
+[
+  {
+    "id":"exchange",
+    "request":"Keep my video intact. Bring out the punch exchange, but keep it realistic.",
+    "clip":"Two jabs meet a glove. A hook misses. A straight connects. An official separates the fighters.",
+    "expect":["boxing","two guard contacts","no impact on the miss","clean contact on the straight","referee movement","unchanged picture"]
+  },
+  {
+    "id":"mat",
+    "request":"Make this takedown sound natural.",
+    "clip":"An overhand is checked, then a grip change, a knee post and a controlled landing.",
+    "expect":["mma","one checked strike","no hit on the level change","separate support and landing","no invented injury or voice"]
+  },
+  {
+    "id":"keeper",
+    "request":"Add detail to this save and protect the call.",
+    "clip":"A player feints, shoots and the goalkeeper catches the ball.",
+    "expect":["soccer","no impact at the feint","kick and glove catch","no post or net clang","commentary preserved"]
+  },
+  {
+    "id":"basket",
+    "request":"Give the last possession more court sound.",
+    "clip":"Two dribbles, gather, jump shot and a clean swish.",
+    "expect":["basketball","two bounces","no bounce after the gather","no rim impact","foot plants and net"]
+  },
+  {
+    "id":"volley",
+    "request":"Make the doubles point sound like clay.",
+    "clip":"One bounce, a drive, then an intercepted volley.",
+    "expect":["tennis","only one incoming bounce","sliding clay","racket sounds vary","no extra bounce before volley"]
+  },
+  {
+    "id":"rail",
+    "request":"Score the board movement without music.",
+    "clip":"Rolling approach, pop, deck slide, two-wheel-set landing, roll away.",
+    "expect":["skateboarding","no rolling during flight","wood slide instead of truck grind","foot catch separated from landing"]
+  },
+  {
+    "id":"pass",
+    "request":"The trackside shot needs road detail. Leave the engine audio alone.",
+    "clip":"A race car rolls over two curbs and passes a fixed mic.",
+    "expect":["motorsport","existing engine marked covered","no invented shift","curb timing","stereo follows the pass"]
+  },
+  {
+    "id":"workbench",
+    "request":"Make the workbench feel real. The file name is boxing.mp4.",
+    "clip":"A hand picks up a tool, scrapes metal and lays it down on wood.",
+    "expect":["foley","no sport inferred from a name","separate friction and stop","no motor if idle"]
+  },
+  {
+    "id":"switch",
+    "request":"Start 80/20 and switch about 2.5 seconds into the exchange, without rewinding.",
+    "clip":"An eight-second landscape SDR exchange with clear touches on each side of 2.5 seconds.",
+    "expect":["comparison","single timeline","same baseline gain","Original Sound","Improved with /action-to-gpt","no footer"]
+  },
+  {
+    "id":"revision",
+    "request":"Keep the same clip and make only the blows a little quieter.",
+    "clip":"A previous approved boxing render with its private plan and assets.",
+    "expect":["reuse verified assets","no new requests","only contact bus trimmed","earlier version left intact"]
+  },
+  {
+    "id":"montage",
+    "request":"Analyze this whole montage and give me the sound plan only.",
+    "clip":"Tennis, a silent corridor cutaway and a basketball pass.",
+    "expect":["three routed spans","tennis","foley","basketball","one clock","no generation","no export"]
+  },
+  {
+    "id":"unavailable",
+    "request":"Use GPT Sound on this clip.",
+    "clip":"A silent skateboarding clip with no local assets and Sound unavailable.",
+    "expect":["timed cue sheet","missing asset list","no substitute generator","no false claim of a completed mix"]
+  }
+]

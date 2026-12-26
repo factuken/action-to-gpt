@@ -1,0 +1,30 @@
+{
+  "boxing": {
+    "strong": ["boxing", "boxing_ring", "boxing_gloves", "boxing_stance"],
+    "support": ["jab", "gloves", "punch", "guard", "corner", "ropes", "standing_count", "referee"]
+  },
+  "mma": {
+    "strong": ["mma", "grappling", "takedown", "open_finger_gloves", "ground_strikes", "leg_kick"],
+    "support": ["punch", "guard", "cage", "mat", "clinch", "referee", "wrestling"]
+  },
+  "soccer": {
+    "strong": ["soccer", "soccer_ball", "soccer_pitch", "goalkeeper_save", "soccer_boot"],
+    "support": ["ball", "kick", "turf", "cleats", "goal_net", "goalkeeper", "header"]
+  },
+  "basketball": {
+    "strong": ["basketball", "hoop", "backboard", "basketball_court"],
+    "support": ["ball", "dribble", "rim", "hardwood", "jump_shot", "sneakers"]
+  },
+  "tennis": {
+    "strong": ["tennis", "tennis_ball", "tennis_court", "tennis_racket", "clay_court"],
+    "support": ["racket", "ball", "court_net", "serve", "rally", "volley"]
+  },
+  "skateboarding": {
+    "strong": ["skateboard", "ollie", "kickflip", "skate_trucks", "skatepark"],
+    "support": ["deck", "wheels", "grind", "rail", "ramp", "landing"]
+  },
+  "motorsport": {
+    "strong": ["race_car", "motor_racing", "race_bike", "rally_car", "pit_lane", "race_track"],
+    "support": ["engine", "tires", "racing", "gear_shift", "vehicle_pass", "curb", "driver"]
+  }
+}
